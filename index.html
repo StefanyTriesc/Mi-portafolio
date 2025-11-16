@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portafolio</title>
+</head>
+
+<body>
+    <!--este es el encabezado principal-->
+    <!--Mi nombre,lema,mi foto de perfil-->
+    <header>
+        <h1> Stefany Meilyn Triana Escorza </h1>
+        <p> <em>"El riesgo de hacer es mejor que el arrepentimiento de no intentar" </em></p>
+        <!--el width suele ir en el archivo css,pero lo puse aqui ya que la imagen abarca mucho-->
+        <img src="Imagen/FTDP.jpg" alt="Foto de perfil" width="25%">
+        <nav>
+            <!--enlaces internos (menu) para navegar por la página-->
+            <h2> Datos sobre mi </h2>
+            <ul>
+                <li> <a href="#Sobre-mi">Sobre mi </a></li>
+                <li> <a href="#Lista-de-intereses"> Lista de intereses </a> </li>
+                <li> <a href="#Tabla-de-habilidades"> Tabla de habilidades </a> </li>
+                <li> <a href="#Multimedia"> Presentacion personal </a> </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Aqui empieza contenido principal ,sobre mi -->
+    <main>
+        <section id="Sobre-mi">
+            <h2>Sobre mí</h2>
+            <!--Descripcion personal-->
+            <p>
+                <mark>Soy Stefany Triana</mark>
+                <strong>,soy estudiante del tercer semestre de la carrera de Ingenieria en Sistemas de información</strong>
+                una persona curiosa y en constante aprendizaje,además de paciente y honesta.<br/> Me caracterizo por mi dedicación,
+                mi interes por mejorar cada día y mi enfoque en alcanzar mis metas.<br/>
+                <em>Mi tiempo es muy valioso para mi,dependiendo de este factor me guio en cualquier decisión que tomaré, sobre cuanto tiempo tendría que ocupar y en que parte de mis actividades debo recortar mi tiempo para cumplir con la nueva responsabilidad pendiente.</em>
+            </p>
+        </section>
+        <!--Seccion sobre mis intereses-->
+        <section id="Lista-de-intereses">
+            <h3>Lista de intereses</h3>
+            <ul>
+                <li>Me gusta observar proyectos tecnológicos y tambien sobre fallas de dispositivos</li>
+                <li>Descubrir nuevas herramientas tecnológicas</li>
+                <li>Encuentro inspiración en la lectura y en el aprendizaje continuo</li>
+                <li>Mejorar continuamente mis habilidades para interactuar con otras personas</li>
+                <li>Estoy dispuesta a crecer mi conocimiento mediante capacitaciones y cursos que saquen mi potencial en base a lo tecnológico</li>
+            </ul>
+        </section>
+        <!-- Seccion de tabla de habilidades -->
+        <section id="Tabla-de-habilidades">
+            <h2>Tabla de Habilidades</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Habilidad</th>
+                        <th>Nivel</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Trabajo en equipo</td>
+                        <td>Alto</td>
+                    </tr>
+                    <tr>
+                        <td>Creatividad</td>
+                        <td>Medio</td>
+                    </tr>
+                    <tr>
+                        <td>Capacidad de Organización</td>
+                        <td>Alto</td>
+                    </tr>
+                    <tr>
+                        <td>Comunicación efectiva</td>
+                        <td>Medio</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total de habilidades: 4</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <!--Audio de presentación personal-->
+        <section id="Multimedia">
+            <h3>Presentación personal</h3>
+            <audio controls>
+                <source src="Audio/audio.mp3" type="audio/mpeg">
+                Tu navegador no soporta audio
+            </audio>
+        </section>
+        <!--formulario-->
+        <section id="Formulario">
+            <h2>Formulario</h2>
+            <form>
+                <fieldset>
+                    <!--nombre-->
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required><br/><br/>
+                    <!--Correo-->
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required><br/><br/>
+                    <!--edad-->
+                    <label for="edad">Edad:</label>
+                    <input type="number" id="edad" name="edad" min="15" max="60" required><br/><br/>
+                    <!--Genero-->
+                    <label for="genero">Género:</label>
+                    <select id="genero" name="genero" required>
+                        <option value="">Seleccione..</option>
+                        <option value="femenino">femenino</option>
+                        <option value="masculino">masculino</option>
+                    </select>
+                    <br/>
+                    <!--Intereses-->
+                    <label for="intereses">Intereses:</label><br>
+                    <textarea id="intereses" name="intereses" rows="4" cols="50" required></textarea><br/><br/>
+                </fieldset>
+                <!--comentario-->
+                <fieldset>
+                    <legend>Comentarios:</legend>
+                    <textarea id="comentarios" name="comentarios" rows="4" cols="50" required></textarea><br/><br/>
+                </fieldset>
+                <button type="submit">Enviar</button>
+            </form><!--fin del formulario-->
+            <br/>
+
+        </section>
+    </main>
+
+    <!--Footer Derechos,año,redes,autor-->
+    <footer>
+        <a href="https://github.com/StefanyTriesc"  target="blank" >Puedes encontrarme en Github</a><br/>
+        <a href="https://www.instagram.com/stefy_triesc/profilecard/?igsh=YjEzank5a2Zlcmhq" target="blank">Puedes encontrarme en Instagram</a><br/>
+        <p>&copy;2025 Stefany Meilyn Triana Escorza. Todos los derechos reservados. </p>
+    </footer>
+    
+</body>
+</html>
